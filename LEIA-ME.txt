@@ -1,10 +1,12 @@
-CORRIDA DAS MOEDAS 64 - v34 ARCADE PLAYABLE BUILD
+CORRIDA DAS MOEDAS 64 - v34.1 HOTFIX
 
-Esta e uma consolidacao jogavel da base v13, com melhorias: aceleracao e freio, velocidade variavel, combustivel, energia, coleta de combustivel (objetos verdes), distancia, fases progressivas, garagem para escolher os sete carros, pausa e som. Mantem os controles de toque do iPhone.
+CORRECOES CRITICAS
+1. Removida inicializacao prematura da pista que acessava elapsed antes de sua declaracao e interrompia o JavaScript.
+2. Botoes ACELERAR e FREAR agora aparecem e estao conectados ao controle touch.
+3. Troca de veiculo possui modelo reserva se o GLB ainda nao carregou.
+4. Cache atualizado para v34.1.
 
-CONTROLES: esquerda/direita para dirigir; + para acelerar; - para frear; pausa no botao. O jogo dura ate 90 segundos, ou termina se a energia acabar.
+PUBLICAR: Extraia o ZIP. No GitHub, abra o mesmo repositorio > Add file > Upload files > envie TODOS os arquivos > Commit changes. Aguarde Pages. Abra no Safari, atualize e feche/reabra o app da tela inicial. Se continuar vendo COAST DRIVE 10, o cache antigo ainda esta ativo.
 
-LIMITACOES: esta versao NAO corresponde a 21 versoes independentes implementadas e testadas; e um salto consolidado a partir da v13. Nao inclui clima dinamico nem fisica realista. Modelos GLB estilizados. Three.js e carregado por CDN, exigindo internet para primeira abertura.
-
-PUBLICAR: Extraia ZIP, envie TODOS os arquivos no repositorio GitHub existente via Add file > Upload files > Commit changes. Aguarde Pages; recarregue pelo Safari e reabra o PWA.
+AVISO: validação de sintaxe e integridade do ZIP; nao foi possivel testar no Safari do iPhone. Three.js usa CDN.
 Visual in this file was generated with Microsoft Copilot.
