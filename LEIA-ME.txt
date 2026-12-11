@@ -1,12 +1,10 @@
-CORRIDA DAS MOEDAS 64 - v34.1 HOTFIX
+CORRIDA DAS MOEDAS 64 - v34.2 CORRECAO DE INICIALIZACAO
 
-CORRECOES CRITICAS
-1. Removida inicializacao prematura da pista que acessava elapsed antes de sua declaracao e interrompia o JavaScript.
-2. Botoes ACELERAR e FREAR agora aparecem e estao conectados ao controle touch.
-3. Troca de veiculo possui modelo reserva se o GLB ainda nao carregou.
-4. Cache atualizado para v34.1.
+CAUSA CONFIRMADA NO CODIGO: decor.push(reflector) era executado antes da declaracao let decor=[], causando ReferenceError e impedindo a criacao do jogo. Corrigida a ordem de declaracao. A cor bege da tela e o canvas sem renderizacao eram compativeis com esta falha.
 
-PUBLICAR: Extraia o ZIP. No GitHub, abra o mesmo repositorio > Add file > Upload files > envie TODOS os arquivos > Commit changes. Aguarde Pages. Abra no Safari, atualize e feche/reabra o app da tela inicial. Se continuar vendo COAST DRIVE 10, o cache antigo ainda esta ativo.
+Outras alteracoes: mensagens de erro agora aparecem na tela, se o carregamento falhar. Botoes de aceleracao e freio preservados.
 
-AVISO: validação de sintaxe e integridade do ZIP; nao foi possivel testar no Safari do iPhone. Three.js usa CDN.
+PUBLICAR: Extraia ZIP, envie TODOS os arquivos ao repositorio GitHub existente usando Add file > Upload files > Commit changes. Aguarde Pages. Abra a URL no Safari e recarregue, feche e reabra o app instalado. Confirme v34.2 no titulo.
+
+Limite: sintaxe e ZIP validados; renderizacao real no Safari nao testada. Three.js exige internet para carregar a biblioteca.
 Visual in this file was generated with Microsoft Copilot.
