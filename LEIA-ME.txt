@@ -1,10 +1,10 @@
-CORRIDA DAS MOEDAS 64 - v12 CARROS DETALHADOS
+CORRIDA DAS MOEDAS 64 - v13 SOM E DETALHES
 
-Melhorias: novos modelos GLB dos sete carros, com carrocerias em camadas, superficies de teto e vidros, retrovisores, detalhes nas lanternas, grade, para-choques, frisos e barras de teto no Volvo. Ajustes de exposicao e movimentos de suspensao.
+NOVO: som de motor sintetizado, coleta de moedas, colisao, inicio e fim; botao de som para ligar/desligar. O som inicia somente apos tocar COMEÇAR devido as restricoes do Safari iOS.
 
-Os modelos continuam interpretacoes low-poly leves inspiradas nos carros citados, nao replicas oficiais ou modelos automotivos de alta fidelidade.
+Cenario: refletores na pista, detalhes e materiais mantidos. Controles touch corrigidos preservados. Modelos GLB leves continuam estilizados, nao replicas oficiais realistas.
 
-PUBLICAR: extraia este ZIP e envie TODOS os arquivos (inclusive os sete .glb) no seu repositorio GitHub: Add file > Upload files > Commit changes. Aguarde Pages; recarregue pelo Safari e reabra o app.
+ATUALIZAR: Extraia o ZIP. No GitHub abra seu repositorio > Add file > Upload files > selecione TODOS os arquivos > Commit changes. Aguarde GitHub Pages; abra a URL no Safari, atualize e feche/reabra o app instalado.
 
-Three.js depende de CDN para primeira abertura. Controles iPhone preservados.
+Three.js carregado por CDN, requer internet na primeira abertura.
 Visual in this file was generated with Microsoft Copilot.
