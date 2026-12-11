@@ -1,13 +1,6 @@
-CORRIDA DAS MOEDAS 64 - GARAGEM REAL v3
+VERSAO 4 - SUNSET BAY
+Extraia o ZIP. No GitHub, abra seu repositorio > Add file > Upload files, envie todos os arquivos extraidos e clique Commit changes. Aguarde GitHub Pages publicar. No iPhone abra o link no Safari e recarregue, depois feche e reabra o jogo da tela inicial.
 
-ATUALIZAR NO GITHUB
-1. Descompacte este ZIP no computador.
-2. Abra o repositorio GitHub existente na branch main.
-3. Clique Add file > Upload files.
-4. Selecione TODOS os arquivos extraidos, nao o ZIP. Os arquivos com o mesmo nome substituem as versoes anteriores.
-5. Clique Commit changes. Aguarde a publicacao do GitHub Pages.
-6. No iPhone abra a URL no Safari com internet e recarregue; depois feche e reabra o app instalado na tela inicial. Se necessario, repita uma vez para ativar o novo service worker.
-
-NOVO: Volvo XC90 2025 controlado pelo jogador; trafego inspirado em Renault Kwid, Captur, Megane, Chevrolet Corsa Classic, Fiat Tipo e Uno. Arte ilustrativa estilizada, nao modelos 3D oficiais.
+O cenario e uma arte estatica original com efeitos de movimento sobrepostos. Nao e uma pista 3D navegavel como Horizon Chase.
 
 Visual in this file was generated with Microsoft Copilot.
