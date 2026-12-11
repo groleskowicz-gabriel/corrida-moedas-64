@@ -1,6 +1,9 @@
-VERSAO 4 - SUNSET BAY
-Extraia o ZIP. No GitHub, abra seu repositorio > Add file > Upload files, envie todos os arquivos extraidos e clique Commit changes. Aguarde GitHub Pages publicar. No iPhone abra o link no Safari e recarregue, depois feche e reabra o jogo da tela inicial.
+CORRIDA DAS MOEDAS 64 - 3D COAST DRIVE v5
 
-O cenario e uma arte estatica original com efeitos de movimento sobrepostos. Nao e uma pista 3D navegavel como Horizon Chase.
+Esta versao usa Three.js WebGL 2 via CDN (requer internet para carregar a biblioteca; o jogo nao e totalmente offline).
+
+PUBLICAR: Descompacte e envie os arquivos ao repositorio existente no GitHub via Add file > Upload files > Commit changes. Aguarde GitHub Pages. Abra o link no Safari e recarregue, feche e reabra o app instalado.
+
+NOVO: pista e veiculos em geometria 3D, camera de perseguicao, arvores, ponte, sombras de materiais, moedas 3D e trafego. Os carros sao prototipos 3D estilizados, nao modelos oficiais detalhados.
 
 Visual in this file was generated with Microsoft Copilot.
