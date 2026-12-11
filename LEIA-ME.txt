@@ -1,9 +1,10 @@
-CORRIDA DAS MOEDAS 64 - v11 GLB
+CORRIDA DAS MOEDAS 64 - v12 CARROS DETALHADOS
 
-Esta versao contem SETE arquivos .glb (glTF binario 2.0), um para cada carro: Volvo XC90 estilizado, Kwid, Captur, Megane, Corsa Classic, Tipo e Uno. Sao modelos leves feitos com geometria simplificada e cores diferentes, NAO replicas oficiais realistas.
-O jogo usa GLTFLoader do Three.js e mantem um modelo 3D reserva se algum GLB nao carregar. Os controles touch e a pista curva continuam.
+Melhorias: novos modelos GLB dos sete carros, com carrocerias em camadas, superficies de teto e vidros, retrovisores, detalhes nas lanternas, grade, para-choques, frisos e barras de teto no Volvo. Ajustes de exposicao e movimentos de suspensao.
 
-ATUALIZACAO: Extraia o ZIP e envie TODOS os arquivos (incluindo .glb) no mesmo repositorio GitHub via Add file > Upload files > Commit changes. Aguarde Pages; atualize no Safari e reinicie o PWA.
+Os modelos continuam interpretacoes low-poly leves inspiradas nos carros citados, nao replicas oficiais ou modelos automotivos de alta fidelidade.
 
-Requer internet para importar Three.js e GLTFLoader da CDN na primeira abertura.
+PUBLICAR: extraia este ZIP e envie TODOS os arquivos (inclusive os sete .glb) no seu repositorio GitHub: Add file > Upload files > Commit changes. Aguarde Pages; recarregue pelo Safari e reabra o app.
+
+Three.js depende de CDN para primeira abertura. Controles iPhone preservados.
 Visual in this file was generated with Microsoft Copilot.
