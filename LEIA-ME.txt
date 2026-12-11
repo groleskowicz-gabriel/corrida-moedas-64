@@ -1,10 +1,10 @@
-CORRIDA DAS MOEDAS 64 - v13 SOM E DETALHES
+CORRIDA DAS MOEDAS 64 - v34 ARCADE PLAYABLE BUILD
 
-NOVO: som de motor sintetizado, coleta de moedas, colisao, inicio e fim; botao de som para ligar/desligar. O som inicia somente apos tocar COMEÇAR devido as restricoes do Safari iOS.
+Esta e uma consolidacao jogavel da base v13, com melhorias: aceleracao e freio, velocidade variavel, combustivel, energia, coleta de combustivel (objetos verdes), distancia, fases progressivas, garagem para escolher os sete carros, pausa e som. Mantem os controles de toque do iPhone.
 
-Cenario: refletores na pista, detalhes e materiais mantidos. Controles touch corrigidos preservados. Modelos GLB leves continuam estilizados, nao replicas oficiais realistas.
+CONTROLES: esquerda/direita para dirigir; + para acelerar; - para frear; pausa no botao. O jogo dura ate 90 segundos, ou termina se a energia acabar.
 
-ATUALIZAR: Extraia o ZIP. No GitHub abra seu repositorio > Add file > Upload files > selecione TODOS os arquivos > Commit changes. Aguarde GitHub Pages; abra a URL no Safari, atualize e feche/reabra o app instalado.
+LIMITACOES: esta versao NAO corresponde a 21 versoes independentes implementadas e testadas; e um salto consolidado a partir da v13. Nao inclui clima dinamico nem fisica realista. Modelos GLB estilizados. Three.js e carregado por CDN, exigindo internet para primeira abertura.
 
-Three.js carregado por CDN, requer internet na primeira abertura.
+PUBLICAR: Extraia ZIP, envie TODOS os arquivos no repositorio GitHub existente via Add file > Upload files > Commit changes. Aguarde Pages; recarregue pelo Safari e reabra o PWA.
 Visual in this file was generated with Microsoft Copilot.
