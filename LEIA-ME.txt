@@ -1,10 +1,10 @@
-CORRIDA DAS MOEDAS 64 - v7
+CORRIDA DAS MOEDAS 64 - 3D v8
 
-Correcoes: controles iPhone com selecao de texto e menu de contexto desativados, captura de toque e liberacao confiavel. Indicadores internos nao interceptam toque.
-Melhorias visuais: camera dinamica e elementos de pista com efeito de curva; veiculos permanecem geometrias 3D sem imagens retangulares. O asfalto ainda e um plano reto, nao uma curva 3D real.
+Melhorias: carroceria 3D com grade frontal, retrovisores, rodas e calotas, farois, lanternas e rack de teto; nova paisagem costeira com agua, predios, montanhas, postes e sol; camera um pouco mais elevada.
+Os controles touch da v7 foram preservados.
+A pista continua com geometria reta e efeito de curva nos elementos, nao e ainda uma pista 3D curvada fisicamente. Os carros sao modelos estilizados, nao replicas oficiais.
 
-PUBLICAR: Extraia o ZIP. No GitHub, abra seu repositorio > Add file > Upload files, envie todos os arquivos e confirme em Commit changes. Aguarde GitHub Pages e atualize no Safari; feche e reabra o app instalado.
+PUBLICAR: Descompacte; GitHub > seu repositorio > Add file > Upload files > envie todos os arquivos > Commit changes. Depois abra a URL no Safari, recarregue e reinicie o PWA da tela inicial.
 
 Three.js carregado por CDN, requer internet para primeira carga.
-
 Visual in this file was generated with Microsoft Copilot.
