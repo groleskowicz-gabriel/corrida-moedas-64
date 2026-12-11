@@ -1,8 +1,10 @@
-VERSAO 6 - CORRECAO DOS VEICULOS
-Os carros sao construidos em geometria 3D, sem sprites ou fundos retangulares. O jogador ve a traseira do SUV; os carros que se aproximam mostram a frente.
+CORRIDA DAS MOEDAS 64 - v7
 
-ATUALIZAR: Extraia o ZIP; no GitHub, abra seu repositorio > Add file > Upload files, selecione TODOS os arquivos extraidos e clique Commit changes. Espere a publicacao do GitHub Pages. No Safari, atualize o site e reinicie o aplicativo da tela inicial.
+Correcoes: controles iPhone com selecao de texto e menu de contexto desativados, captura de toque e liberacao confiavel. Indicadores internos nao interceptam toque.
+Melhorias visuais: camera dinamica e elementos de pista com efeito de curva; veiculos permanecem geometrias 3D sem imagens retangulares. O asfalto ainda e um plano reto, nao uma curva 3D real.
 
-O Three.js vem da CDN jsDelivr e requer conexao na primeira carga. Os modelos sao prototipos estilizados, nao replicas oficiais.
+PUBLICAR: Extraia o ZIP. No GitHub, abra seu repositorio > Add file > Upload files, envie todos os arquivos e confirme em Commit changes. Aguarde GitHub Pages e atualize no Safari; feche e reabra o app instalado.
+
+Three.js carregado por CDN, requer internet para primeira carga.
 
 Visual in this file was generated with Microsoft Copilot.
