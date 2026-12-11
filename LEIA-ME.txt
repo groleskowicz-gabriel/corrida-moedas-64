@@ -1,8 +1,9 @@
-CORRIDA DAS MOEDAS 64 - v9 PISTA CURVA 3D
+CORRIDA DAS MOEDAS 64 - v11 GLB
 
-NOVO: a superficie do asfalto agora e uma malha tridimensional com centro variavel e bordas acompanhando curvas. Faixas e trafego acompanham a curvatura, camera acompanha a estrada. Controles touch preservados.
+Esta versao contem SETE arquivos .glb (glTF binario 2.0), um para cada carro: Volvo XC90 estilizado, Kwid, Captur, Megane, Corsa Classic, Tipo e Uno. Sao modelos leves feitos com geometria simplificada e cores diferentes, NAO replicas oficiais realistas.
+O jogo usa GLTFLoader do Three.js e mantem um modelo 3D reserva se algum GLB nao carregar. Os controles touch e a pista curva continuam.
 
-OBSERVACAO: prototipo de corrida arcade. Nao e um simulador fisico; carros sao modelos 3D estilizados e ainda nao reproducoes oficiais. Three.js e carregado por CDN, portanto precisa de internet para inicializar.
+ATUALIZACAO: Extraia o ZIP e envie TODOS os arquivos (incluindo .glb) no mesmo repositorio GitHub via Add file > Upload files > Commit changes. Aguarde Pages; atualize no Safari e reinicie o PWA.
 
-ATUALIZACAO: Extraia o ZIP e envie TODOS os arquivos no repositorio GitHub existente com Add file > Upload files > Commit changes. Aguarde GitHub Pages e recarregue pelo Safari; feche e reabra o PWA.
+Requer internet para importar Three.js e GLTFLoader da CDN na primeira abertura.
 Visual in this file was generated with Microsoft Copilot.
