@@ -1,19 +1,13 @@
-CORRIDA DAS MOEDAS 64 - COSTA NEON
+CORRIDA DAS MOEDAS 64 - GARAGEM REAL v3
 
-PUBLICAR NO GITHUB PAGES
-1. Entre em github.com e crie um repositorio publico, por exemplo corrida-moedas-64.
-2. Use Add file > Upload files e envie os arquivos DE DENTRO desta pasta, nao o ZIP.
-3. Clique em Commit changes.
-4. Abra Settings > Pages > Build and deployment > Source: Deploy from a branch.
-5. Selecione Branch: main e pasta /(root), depois Save.
-6. Aguarde o link HTTPS aparecer em Settings > Pages.
-7. No iPhone abra o link no Safari, toque Compartilhar > Adicionar a Tela de Inicio > Adicionar.
-8. Abra pelo icone; depois da primeira carga completa, o jogo pode funcionar offline.
+ATUALIZAR NO GITHUB
+1. Descompacte este ZIP no computador.
+2. Abra o repositorio GitHub existente na branch main.
+3. Clique Add file > Upload files.
+4. Selecione TODOS os arquivos extraidos, nao o ZIP. Os arquivos com o mesmo nome substituem as versoes anteriores.
+5. Clique Commit changes. Aguarde a publicacao do GitHub Pages.
+6. No iPhone abra a URL no Safari com internet e recarregue; depois feche e reabra o app instalado na tela inicial. Se necessario, repita uma vez para ativar o novo service worker.
 
-TESTE LOCAL NO COMPUTADOR
-Abra index.html em um navegador. O service worker so funciona com HTTPS ou localhost.
+NOVO: Volvo XC90 2025 controlado pelo jogador; trafego inspirado em Renault Kwid, Captur, Megane, Chevrolet Corsa Classic, Fiat Tipo e Uno. Arte ilustrativa estilizada, nao modelos 3D oficiais.
 
-ARTE
 Visual in this file was generated with Microsoft Copilot.
-
-Observacao: este jogo e uma criacao original inspirada no genero de corridas arcade, nao uma reproducao de Horizon Chase.
