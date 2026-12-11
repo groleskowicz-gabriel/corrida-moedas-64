@@ -1,0 +1,19 @@
+CORRIDA DAS MOEDAS 64 - COSTA NEON
+
+PUBLICAR NO GITHUB PAGES
+1. Entre em github.com e crie um repositorio publico, por exemplo corrida-moedas-64.
+2. Use Add file > Upload files e envie os arquivos DE DENTRO desta pasta, nao o ZIP.
+3. Clique em Commit changes.
+4. Abra Settings > Pages > Build and deployment > Source: Deploy from a branch.
+5. Selecione Branch: main e pasta /(root), depois Save.
+6. Aguarde o link HTTPS aparecer em Settings > Pages.
+7. No iPhone abra o link no Safari, toque Compartilhar > Adicionar a Tela de Inicio > Adicionar.
+8. Abra pelo icone; depois da primeira carga completa, o jogo pode funcionar offline.
+
+TESTE LOCAL NO COMPUTADOR
+Abra index.html em um navegador. O service worker so funciona com HTTPS ou localhost.
+
+ARTE
+Visual in this file was generated with Microsoft Copilot.
+
+Observacao: este jogo e uma criacao original inspirada no genero de corridas arcade, nao uma reproducao de Horizon Chase.
