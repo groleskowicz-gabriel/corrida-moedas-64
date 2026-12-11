@@ -1,10 +1,8 @@
-CORRIDA DAS MOEDAS 64 - 3D v8
+CORRIDA DAS MOEDAS 64 - v9 PISTA CURVA 3D
 
-Melhorias: carroceria 3D com grade frontal, retrovisores, rodas e calotas, farois, lanternas e rack de teto; nova paisagem costeira com agua, predios, montanhas, postes e sol; camera um pouco mais elevada.
-Os controles touch da v7 foram preservados.
-A pista continua com geometria reta e efeito de curva nos elementos, nao e ainda uma pista 3D curvada fisicamente. Os carros sao modelos estilizados, nao replicas oficiais.
+NOVO: a superficie do asfalto agora e uma malha tridimensional com centro variavel e bordas acompanhando curvas. Faixas e trafego acompanham a curvatura, camera acompanha a estrada. Controles touch preservados.
 
-PUBLICAR: Descompacte; GitHub > seu repositorio > Add file > Upload files > envie todos os arquivos > Commit changes. Depois abra a URL no Safari, recarregue e reinicie o PWA da tela inicial.
+OBSERVACAO: prototipo de corrida arcade. Nao e um simulador fisico; carros sao modelos 3D estilizados e ainda nao reproducoes oficiais. Three.js e carregado por CDN, portanto precisa de internet para inicializar.
 
-Three.js carregado por CDN, requer internet para primeira carga.
+ATUALIZACAO: Extraia o ZIP e envie TODOS os arquivos no repositorio GitHub existente com Add file > Upload files > Commit changes. Aguarde GitHub Pages e recarregue pelo Safari; feche e reabra o PWA.
 Visual in this file was generated with Microsoft Copilot.
