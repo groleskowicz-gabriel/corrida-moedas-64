@@ -1,10 +1,15 @@
-CORRIDA DAS MOEDAS 64 - v34.2 CORRECAO DE INICIALIZACAO
+CORRIDA DAS MOEDAS 64 - V90 ARCADE REBUILD
 
-CAUSA CONFIRMADA NO CODIGO: decor.push(reflector) era executado antes da declaracao let decor=[], causando ReferenceError e impedindo a criacao do jogo. Corrigida a ordem de declaracao. A cor bege da tela e o canvas sem renderizacao eram compativeis com esta falha.
+Esta e uma NOVA versao consolidada e funcional em Canvas 2D com perspectiva pseudo-3D. Nao usa Three.js nem GLB. A decisao elimina dependencias externas que causavam tela vazia.
 
-Outras alteracoes: mensagens de erro agora aparecem na tela, se o carregamento falhar. Botoes de aceleracao e freio preservados.
+SOM: sintetizado pelo Web Audio API. No iPhone, toque COMEÇAR para liberar o audio. Verifique volume fisico e modo silencioso. Botao Som alterna ligado/desligado.
 
-PUBLICAR: Extraia ZIP, envie TODOS os arquivos ao repositorio GitHub existente usando Add file > Upload files > Commit changes. Aguarde Pages. Abra a URL no Safari e recarregue, feche e reabra o app instalado. Confirme v34.2 no titulo.
+CONTROLES: esquerda, direita, freio (-), acelerador (+), garagem, pausa.
 
-Limite: sintaxe e ZIP validados; renderizacao real no Safari nao testada. Three.js exige internet para carregar a biblioteca.
+RECURSOS: moedas, cronometro 90s, recorde, 7 carros estilizados, trafego contrario, colisao, combustivel, vida, fases, chuva e noite, sons.
+
+PUBLICAR: extraia e envie os seis arquivos desta pasta ao mesmo repositorio GitHub (Add file > Upload files > Commit changes). Espere GitHub Pages atualizar; abra no Safari e recarregue, feche e reabra o PWA.
+
+IMPORTANTE: V35-V89 NAO foram produzidas como 55 builds individuais. V90 e um salto consolidado, nao uma cadeia validada de 56 releases. O visual e 2D pseudo-3D, nao 3D WebGL.
+
 Visual in this file was generated with Microsoft Copilot.

@@ -1,0 +1,8 @@
+V35: prioridade para audio acionado por toque.
+V36-V49: base de controles, interface, contadores e som.
+V50-V64: garagem, trafego, colisao, combustivel e progressao.
+V65-V79: chuva, noite, cenarios, pausas e recordes.
+V80-V89: ajustes de desempenho, cache e compatibilidade.
+V90: build consolidado entregue.
+
+Os intervalos sao marcos de planejamento, nao builds individuais concluidos.
